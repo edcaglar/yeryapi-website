@@ -3,15 +3,24 @@ import { NextResponse } from "next/server";
 import { Resend } from "resend";
 import { ZodError } from "zod";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+// Lazy initialization to avoid build-time API key requirement
+let resend: Resend | null = null;
+
+function getResend(): Resend {
+  if (!resend) {
+    resend = new Resend(process.env.RESEND_API_KEY);
+  }
+  return resend;
+}
 
 export async function POST(req: Request) {
   try {
     const body = await req.json();
     const data = contactSchema.parse(body);
 
+    const resendClient = getResend();
     // İsteğe bağlı: basit rate-limit (IP başına) eklenebilir.
-    const result = await resend.emails.send({
+    const result = await resendClient.emails.send({
       from: "iletisim@yeryapigroup.com", // (domainin Resend’de verified olmalı)
       to: ["info@yeryapigroup.com"], // teslim alacağın adres
       subject: "Yer Yapı - Yeni İletişim Mesajı",

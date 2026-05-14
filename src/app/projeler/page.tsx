@@ -14,7 +14,32 @@ import { Button } from "@/components/ui/button";
 export const metadata: Metadata = {
   title: "Projeler ve Referans İşler | Yer Yapı Group",
   description:
-    "Yer Yapı Group’un HES, karayolu, TEİAŞ, imar planına esas rapor, zemin etüdü ve sondaj projelerindeki referans işlerini inceleyin.",
+    "Yer Yapı Group'un HES, karayolu, TEİAŞ, imar planı, zemin etüdü ve sondaj projelerindeki referans işlerini inceleyin.",
+  alternates: {
+    canonical: "https://www.yeryapigroup.com/projeler",
+    languages: {
+      "tr-TR": "https://www.yeryapigroup.com/projeler",
+    },
+  },
+  openGraph: {
+    title: "Projeler ve Referans İşler | Yer Yapı Group",
+    description:
+      "Yer Yapı Group'un HES, karayolu, TEİAŞ, imar planı, zemin etüdü ve sondaj projelerindeki referans işlerini inceleyin.",
+    url: "https://www.yeryapigroup.com/projeler",
+    type: "website",
+    locale: "tr_TR",
+    siteName: "Yer Yapı Group",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Projeler ve Referans İşler | Yer Yapı Group",
+    description:
+      "Yer Yapı Group'un HES, karayolu, TEİAŞ, imar planı, zemin etüdü ve sondaj projelerindeki referans işlerini inceleyin.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 const categoryDescriptions: Record<string, string> = {

@@ -7,7 +7,32 @@ import { serviceDetails } from "@/data/services";
 export const metadata: Metadata = {
   title: "Hizmetler | Yer Yapı Group",
   description:
-    "Yer Yapı Group'un jeolojik-jeoteknik ve jeofizik hizmetleri. Detaylı hizmet sayfalarını inceleyin.",
+    "Yer Yapı Group'un jeolojik-jeoteknik etüt, zemin araştırması, sondaj, hidrojeoloji, maden sondajı ve jeofizik hizmetlerini inceleyin.",
+  alternates: {
+    canonical: "https://www.yeryapigroup.com/hizmetler",
+    languages: {
+      "tr-TR": "https://www.yeryapigroup.com/hizmetler",
+    },
+  },
+  openGraph: {
+    title: "Hizmetler | Yer Yapı Group",
+    description:
+      "Yer Yapı Group'un jeolojik-jeoteknik etüt, zemin araştırması, sondaj, hidrojeoloji, maden sondajı ve jeofizik hizmetlerini inceleyin.",
+    url: "https://www.yeryapigroup.com/hizmetler",
+    type: "website",
+    locale: "tr_TR",
+    siteName: "Yer Yapı Group",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Hizmetler | Yer Yapı Group",
+    description:
+      "Yer Yapı Group'un jeolojik-jeoteknik etüt, zemin araştırması, sondaj, hidrojeoloji, maden sondajı ve jeofizik hizmetlerini inceleyin.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 const categories = [

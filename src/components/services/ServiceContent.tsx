@@ -58,7 +58,7 @@ export default function ServiceContent({ service }: ServiceContentProps) {
             {service.relatedStaff && service.relatedStaff.length > 0 && (
               <div className="rounded-xl border border-border/50 bg-card p-6">
                 <h2 className="text-xl font-semibold text-foreground mb-4">
-                  Yer Yapı'nın Teknik Kapasitesi
+                  Yer Yapı&apos;nın Teknik Kapasitesi
                 </h2>
                 <ul className="space-y-2 text-sm text-muted-foreground">
                   {service.relatedStaff.map((item) => (

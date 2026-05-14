@@ -6,15 +6,33 @@ import ContactInfo from "@/components/ContactInfo";
 import GoogleMap from "@/components/GoogleMap";
 
 export const metadata: Metadata = {
-  title: "İletişim - Yer Yapı Sondaj & Jeofizik",
+  title: "İletişim | Yer Yapı Group",
   description:
-    "Yer Yapı Sondaj & Jeofizik ile iletişime geçin. Zemin etüdü, sondaj, jeofizik ve maden araştırma hizmetleri için bize ulaşın. Ordu merkezli hizmet.",
-  keywords: "iletişim, zemin etüdü, sondaj, jeofizik, Ordu, telefon, adres",
+    "Jeolojik-jeoteknik etüt, sondaj, zemin araştırması ve jeofizik ölçüm hizmetleri için Yer Yapı Group ile iletişime geçin.",
+  alternates: {
+    canonical: "https://www.yeryapigroup.com/iletisim",
+    languages: {
+      "tr-TR": "https://www.yeryapigroup.com/iletisim",
+    },
+  },
   openGraph: {
-    title: "İletişim - Yer Yapı Sondaj & Jeofizik",
+    title: "İletişim | Yer Yapı Group",
     description:
-      "Yer Yapı Sondaj & Jeofizik ile iletişime geçin. Zemin etüdü, sondaj, jeofizik ve maden araştırma hizmetleri için bize ulaşın.",
-    url: "https://yeryapigroup.com/iletisim",
+      "Jeolojik-jeoteknik etüt, sondaj, zemin araştırması ve jeofizik ölçüm hizmetleri için Yer Yapı Group ile iletişime geçin.",
+    url: "https://www.yeryapigroup.com/iletisim",
+    type: "website",
+    locale: "tr_TR",
+    siteName: "Yer Yapı Group",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "İletişim | Yer Yapı Group",
+    description:
+      "Jeolojik-jeoteknik etüt, sondaj, zemin araştırması ve jeofizik ölçüm hizmetleri için Yer Yapı Group ile iletişime geçin.",
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
 };
 

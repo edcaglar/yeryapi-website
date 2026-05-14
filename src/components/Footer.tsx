@@ -39,9 +39,6 @@ export default function Footer() {
                   {homepageData.contact.phones.join(" - ")}
                 </Link>
               </div>
-              <div className="text-xs text-muted-foreground">
-                Tel / Faks: {homepageData.contact.landline}
-              </div>
               <div className="flex items-center space-x-2 text-sm text-muted-foreground">
                 <Mail className="h-4 w-4 text-orange-primary" />
                 <Link

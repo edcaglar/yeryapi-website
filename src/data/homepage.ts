@@ -70,9 +70,9 @@ export type SlideItem = {
 
 export const homepageData = {
   hero: {
-    title: "Jeolojik, Jeoteknik ve Jeofizik Etütlerde Güvenilir Çözüm Ortağınız",
+    title: "Yer Yapı Sondaj & Jeofizik",
     description:
-      "Yer Yapı Group, 2010 yılından bu yana zemin araştırmaları, sondaj çalışmaları, jeolojik-jeoteknik etütler ve jeofizik ölçüm hizmetleriyle kamu kurumları ve özel sektör projelerine mühendislik çözümleri sunmaktadır.",
+      "Yer Yapı, 2010 yılından bu yana zemin araştırmaları, sondaj çalışmaları, jeolojik-jeoteknik etütler ve jeofizik ölçüm hizmetleriyle kamu kurumları ve özel sektör projelerine mühendislik çözümleri sunmaktadır.",
     primaryCta: {
       label: "Teklif Al",
       href: "/iletisim",
@@ -95,7 +95,7 @@ export const homepageData = {
     description:
       "Şirketimiz 2010 yılında yurtiçi ve yurtdışı jeoteknik çalışmaları yürütmek amacıyla kurulmuştur. Ülke genelinde birçok projede faaliyet göstermiş, kamu kurumlarına ve özel sektör yatırımcılarına yüklenici veya alt yüklenici olarak hizmet vermiştir.",
     highlight:
-      "Parçası olduğumuz tüm projeleri referans gösterebilen, kaliteli işi zamanında teslim eden bir firma olmaktan gurur duyuyoruz.",
+      "",
   },
   services: [
     {
@@ -374,10 +374,9 @@ export const homepageData = {
     ],
   },
   contact: {
-    address: "Şarkiye Mah. Atatürk Bulvarı No: 190/5 Altınordu / Ordu",
-    phones: ["0538 882 2812", "0533 547 7295"],
-    landline: "0 452 666 0045",
-    email: "yer-yapi@outlook.com",
+    address: "Şarkiye Mah. Atatürk Bulvarı No: 190/5 Altınordu / Ordu 52100, Türkiye",
+    phones: ["0452 666 00 45"],
+    email: "info@yeryapigroup.com",
     website: "www.yeryapigroup.com",
   },
   slider: [

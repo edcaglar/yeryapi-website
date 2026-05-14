@@ -18,31 +18,49 @@ export function generateStaticParams() {
 }
 
 type ServicePageProps = {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 };
 
-export function generateMetadata({ params }: ServicePageProps): Metadata {
-  const service = serviceSlugMap[params.slug];
+export async function generateMetadata({ params }: ServicePageProps): Promise<Metadata> {
+  const resolvedParams = await params;
+  const service = serviceSlugMap[resolvedParams.slug];
   if (!service) {
     return { title: "Hizmet Bulunamadi | Yer Yapı Group" };
   }
 
+  const canonical = `https://www.yeryapigroup.com/hizmetler/${resolvedParams.slug}`;
+
   return {
     title: service.seoTitle,
     description: service.seoDescription,
+    alternates: {
+      canonical,
+      languages: {
+        "tr-TR": canonical,
+      },
+    },
     openGraph: {
       title: service.seoTitle,
       description: service.seoDescription,
+      url: canonical,
+      type: "article",
+      locale: "tr_TR",
     },
     twitter: {
+      card: "summary_large_image",
       title: service.seoTitle,
       description: service.seoDescription,
+    },
+    robots: {
+      index: true,
+      follow: true,
     },
   };
 }
 
-export default function ServicePage({ params }: ServicePageProps) {
-  const service = serviceSlugMap[params.slug];
+export default async function ServicePage({ params }: ServicePageProps) {
+  const resolvedParams = await params;
+  const service = serviceSlugMap[resolvedParams.slug];
 
   if (!service) {
     notFound();

@@ -74,7 +74,7 @@ export default function ServiceCTA({ service }: ServiceCTAProps) {
                 </div>
                 <div>
                   <div className="font-semibold text-foreground">Tel / Faks</div>
-                  <div>{homepageData.contact.landline}</div>
+                  <div>{homepageData.contact.phones[0]}</div>
                 </div>
                 <div>
                   <div className="font-semibold text-foreground">E-posta</div>

@@ -36,7 +36,7 @@ export default function QuickContact() {
                       {homepageData.contact.phones.join(" - ")}
                     </Link>
                     <div className="text-sm text-muted-foreground">
-                      Tel / Faks: {homepageData.contact.landline}
+                      Tel / Faks: {homepageData.contact.phones[0]}
                     </div>
                   </div>
                 </div>

@@ -10,16 +10,28 @@ const ibmPlexSans = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.yeryapigroup.com"),
   title: "Yer Yapı Group | Jeolojik, Jeoteknik Etüt ve Sondaj Hizmetleri",
   description:
-    "Yer Yapı Group, 2010 yılından bu yana jeolojik-jeoteknik etütler, zemin araştırma sondajları, jeofizik ölçümler ve imar planına esas rapor hizmetleri sunar.",
+    "Yer Yapı Group, 2010 yılından bu yana jeolojik-jeoteknik etütler, zemin araştırmaları, sondaj ve jeofizik ölçüm hizmetleri sunar.",
+  keywords: [
+    "jeolojik etüt",
+    "jeoteknik etüt",
+    "zemin araştırması",
+    "sondaj",
+    "jeofizik ölçüm",
+    "imar planına esas rapor",
+    "su sondajı",
+    "maden sondajı",
+    "Ordu",
+  ],
   authors: [{ name: "Yer Yapı Group" }],
   creator: "Yer Yapı Group",
   publisher: "Yer Yapı Group",
   openGraph: {
     title: "Yer Yapı Group | Jeolojik, Jeoteknik Etüt ve Sondaj Hizmetleri",
     description:
-      "Yer Yapı Group, 2010 yılından bu yana jeolojik-jeoteknik etütler, zemin araştırma sondajları, jeofizik ölçümler ve imar planına esas rapor hizmetleri sunar.",
+      "Yer Yapı Group, 2010 yılından bu yana jeolojik-jeoteknik etütler, zemin araştırmaları, sondaj ve jeofizik ölçüm hizmetleri sunar.",
     url: "https://www.yeryapigroup.com",
     siteName: "Yer Yapı Group",
     locale: "tr_TR",
@@ -29,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Yer Yapı Group | Jeolojik, Jeoteknik Etüt ve Sondaj Hizmetleri",
     description:
-      "Yer Yapı Group, 2010 yılından bu yana jeolojik-jeoteknik etütler, zemin araştırma sondajları, jeofizik ölçümler ve imar planına esas rapor hizmetleri sunar.",
+      "Yer Yapı Group, 2010 yılından bu yana jeolojik-jeoteknik etütler, zemin araştırmaları, sondaj ve jeofizik ölçüm hizmetleri sunar.",
   },
   robots: {
     index: true,
@@ -43,12 +55,11 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://www.yeryapigroup.com",
+    canonical: "https://www.yeryapigroup.com/",
     languages: {
-      "tr-TR": "https://www.yeryapigroup.com",
+      "tr-TR": "https://www.yeryapigroup.com/",
     },
   },
-  generator: "v0.app",
 };
 
 export default function RootLayout({

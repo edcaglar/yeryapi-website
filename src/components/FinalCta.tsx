@@ -47,7 +47,7 @@ export default function FinalCta() {
                 </div>
                 <div>
                   <div className="font-semibold text-foreground">Tel / Faks</div>
-                  <div>{contact.landline}</div>
+                  <div>{contact.phones[0]}</div>
                 </div>
                 <div>
                   <div className="font-semibold text-foreground">E-posta</div>

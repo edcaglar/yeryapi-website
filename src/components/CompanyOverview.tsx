@@ -15,9 +15,6 @@ export default function CompanyOverview() {
             <p className="text-lg text-muted-foreground leading-relaxed">
               {homepageData.companyIntro.description}
             </p>
-            <div className="rounded-lg border border-border/50 bg-background p-4 text-sm text-muted-foreground">
-              {homepageData.companyIntro.highlight}
-            </div>
           </div>
         </div>
       </div>
