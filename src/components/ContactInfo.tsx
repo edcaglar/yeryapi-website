@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { MapPin, Phone, Clock, Mail, MessageCircle } from "lucide-react";
+import { MapPin, Phone, Mail } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "./ui/button";
+import { homepageData } from "@/data/homepage";
 
 export default function ContactInfo() {
   return (
@@ -21,9 +22,7 @@ export default function ContactInfo() {
             <div>
               <h3 className="font-semibold text-foreground mb-1">Adres</h3>
               <p className="text-muted-foreground">
-                Atatürk Bulvarı 190/5, Altınordu
-                <br />
-                Ordu 52100, Türkiye
+                {homepageData.contact.address}
               </p>
             </div>
           </div>
@@ -34,12 +33,12 @@ export default function ContactInfo() {
             </div>
             <div>
               <h3 className="font-semibold text-foreground mb-1">Telefon</h3>
-              <Link
-                href="tel:+904526660045"
-                className="text-orange-primary hover:text-orange-hover transition-colors text-lg"
-              >
-                0452 666 00 45
-              </Link>
+              <div className="text-orange-primary text-lg">
+                {homepageData.contact.phones.join(" - ")}
+              </div>
+              <div className="text-sm text-muted-foreground">
+                Tel / Faks: {homepageData.contact.landline}
+              </div>
             </div>
           </div>
 
@@ -50,27 +49,11 @@ export default function ContactInfo() {
             <div>
               <h3 className="font-semibold text-foreground mb-1">E-posta</h3>
               <Link
-                href="mailto:info@yeryapigroup.com"
+                href={`mailto:${homepageData.contact.email}`}
                 className="text-orange-primary hover:text-orange-hover transition-colors"
               >
-                info@yeryapigroup.com
+                {homepageData.contact.email}
               </Link>
-            </div>
-          </div>
-
-          <div className="flex items-start space-x-4">
-            <div className="flex-shrink-0 w-12 h-12 bg-orange-primary/10 rounded-lg flex items-center justify-center">
-              <Clock className="h-6 w-6 text-orange-primary" />
-            </div>
-            <div>
-              <h3 className="font-semibold text-foreground mb-1">
-                Çalışma Saatleri
-              </h3>
-              <div className="text-muted-foreground space-y-1">
-                <p>Pazartesi - Cuma: 08:00 - 18:00</p>
-                <p>Cumartesi: 09:00 - 16:00</p>
-                <p>Pazar: Kapalı</p>
-              </div>
             </div>
           </div>
 
@@ -81,7 +64,7 @@ export default function ContactInfo() {
               className="bg-orange-primary text-orange-primary-foreground hover:bg-orange-hover"
             >
               <Link
-                href="tel:+904526660045"
+                href="tel:+905388822812"
                 className="flex items-center justify-center gap-2"
               >
                 <Phone className="h-4 w-4" />
@@ -94,14 +77,8 @@ export default function ContactInfo() {
               variant="outline"
               className="border-orange-primary text-orange-primary hover:bg-orange-primary hover:text-orange-primary-foreground bg-transparent"
             >
-              <Link
-                href="https://wa.me/905388822812?text=Merhaba, hizmetleriniz hakkında bilgi almak istiyorum."
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2"
-              >
-                <MessageCircle className="h-4 w-4" />
-                WhatsApp
+              <Link href="/iletisim" className="flex items-center justify-center gap-2">
+                Teklif Al
               </Link>
             </Button>
           </div>

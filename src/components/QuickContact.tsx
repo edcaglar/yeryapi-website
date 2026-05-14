@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { Phone, MapPin, MessageCircle } from "lucide-react";
+import { Phone, MapPin, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { homepageData } from "@/data/homepage";
 
 export default function QuickContact() {
   return (
@@ -29,11 +30,14 @@ export default function QuickContact() {
                   <div>
                     <div className="font-semibold text-foreground">Telefon</div>
                     <Link
-                      href="tel:+904526660045"
+                      href="tel:+905388822812"
                       className="text-lg text-orange-primary hover:text-orange-hover transition-colors"
                     >
-                      0452 666 00 45
+                      {homepageData.contact.phones.join(" - ")}
                     </Link>
+                    <div className="text-sm text-muted-foreground">
+                      Tel / Faks: {homepageData.contact.landline}
+                    </div>
                   </div>
                 </div>
 
@@ -44,10 +48,23 @@ export default function QuickContact() {
                   <div>
                     <div className="font-semibold text-foreground">Adres</div>
                     <div className="text-muted-foreground">
-                      Atatürk Bulvarı 190/5, Altınordu
-                      <br />
-                      Ordu 52100, Türkiye
+                      {homepageData.contact.address}
                     </div>
+                  </div>
+                </div>
+
+                <div className="flex items-center space-x-4">
+                  <div className="flex-shrink-0 w-12 h-12 bg-orange-primary/10 rounded-lg flex items-center justify-center">
+                    <Mail className="h-6 w-6 text-orange-primary" />
+                  </div>
+                  <div>
+                    <div className="font-semibold text-foreground">E-posta</div>
+                    <Link
+                      href={`mailto:${homepageData.contact.email}`}
+                      className="text-lg text-orange-primary hover:text-orange-hover transition-colors"
+                    >
+                      {homepageData.contact.email}
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -59,7 +76,7 @@ export default function QuickContact() {
                   className="bg-orange-primary text-orange-primary-foreground hover:bg-orange-hover"
                 >
                   <Link
-                    href="tel:+904526660045"
+                    href="tel:+905388822812"
                     className="flex items-center justify-center gap-2"
                   >
                     <Phone className="h-4 w-4" />
@@ -73,13 +90,10 @@ export default function QuickContact() {
                   className="border-orange-primary text-orange-primary hover:bg-orange-primary hover:text-orange-primary-foreground bg-transparent"
                 >
                   <Link
-                    href="https://wa.me/905388822812"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="/iletisim"
                     className="flex items-center justify-center gap-2"
                   >
-                    <MessageCircle className="h-4 w-4" />
-                    WhatsApp
+                    Teklif Al
                   </Link>
                 </Button>
               </div>

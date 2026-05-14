@@ -2,10 +2,15 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
 import Slider from "@/components/Slider";
-import About from "@/components/About";
-import QuickContact from "@/components/QuickContact";
+import CompanyOverview from "@/components/CompanyOverview";
 import Services from "@/components/Services";
-import LogosStrip from "@/components/LogosStrip";
+import WhyYerYapi from "@/components/WhyYerYapi";
+import TrustMetrics from "@/components/TrustMetrics";
+import EquipmentSummary from "@/components/EquipmentSummary";
+import ProjectExperience from "@/components/ProjectExperience";
+import ReferencesSection from "@/components/ReferencesSection";
+import WorkProcess from "@/components/WorkProcess";
+import FinalCta from "@/components/FinalCta";
 
 export default function HomePage() {
   return (
@@ -14,10 +19,15 @@ export default function HomePage() {
       <main>
         <Hero />
         <Slider />
-        <About />
-        <QuickContact />
+        <CompanyOverview />
         <Services />
-        <LogosStrip />
+        <WhyYerYapi />
+        <TrustMetrics />
+        <EquipmentSummary />
+        <ProjectExperience />
+        <ReferencesSection />
+        <WorkProcess />
+        <FinalCta />
       </main>
       <Footer />
     </div>

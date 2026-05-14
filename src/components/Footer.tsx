@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { MapPin, Phone } from "lucide-react";
+import { MapPin, Phone, Mail } from "lucide-react";
+import { homepageData } from "@/data/homepage";
 
 export default function Footer() {
   return (
@@ -10,10 +11,10 @@ export default function Footer() {
           <div className="space-y-4">
             <div className="text-xl font-bold text-foreground">
               <span className="text-orange-primary">Yer Yapı</span>{" "}
-              <span className="text-foreground">Sondaj & Jeofizik</span>
+              <span className="text-foreground">Group</span>
             </div>
             <p className="text-sm text-muted-foreground">
-              Bilimsel Zemin Çözümleri, Güvenli Yapılar İçin
+              Jeolojik, jeoteknik ve jeofizik etütlerde güvenilir çözüm ortağınız.
             </p>
             <p className="text-xs text-muted-foreground">
               YER YAPI SONDAJ JEOLOJİ JEOFİZİK İNŞAAT MÜHENDİSLİK MADEN
@@ -27,15 +28,27 @@ export default function Footer() {
             <div className="space-y-2">
               <div className="flex items-center space-x-2 text-sm text-muted-foreground">
                 <MapPin className="h-4 w-4 text-orange-primary" />
-                <span>Atatürk Bulvarı 190/5, Altınordu, Ordu 52100</span>
+                <span>{homepageData.contact.address}</span>
               </div>
               <div className="flex items-center space-x-2 text-sm text-muted-foreground">
                 <Phone className="h-4 w-4 text-orange-primary" />
                 <Link
-                  href="tel:+904526660045"
+                  href="tel:+905388822812"
                   className="hover:text-orange-primary transition-colors"
                 >
-                  0452 666 00 45
+                  {homepageData.contact.phones.join(" - ")}
+                </Link>
+              </div>
+              <div className="text-xs text-muted-foreground">
+                Tel / Faks: {homepageData.contact.landline}
+              </div>
+              <div className="flex items-center space-x-2 text-sm text-muted-foreground">
+                <Mail className="h-4 w-4 text-orange-primary" />
+                <Link
+                  href={`mailto:${homepageData.contact.email}`}
+                  className="hover:text-orange-primary transition-colors"
+                >
+                  {homepageData.contact.email}
                 </Link>
               </div>
             </div>
@@ -65,7 +78,7 @@ export default function Footer() {
 
         <div className="mt-6 pt-6 border-t border-border">
           <p className="text-xs text-muted-foreground text-center">
-            © 2025 Yer Yapı Sondaj & Jeofizik. Tüm hakları saklıdır.
+            © 2025 Yer Yapı Group. Tüm hakları saklıdır.
           </p>
         </div>
       </div>

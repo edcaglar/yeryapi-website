@@ -25,7 +25,7 @@ export default function Header() {
             </div> */}
             <div className="text-xl font-bold text-foreground">
               <span className="text-orange-primary">Yer Yapı</span>{" "}
-              <span className="text-foreground">Sondaj & Jeofizik</span>
+              <span className="text-foreground">Group</span>
             </div>
           </Link>
 
@@ -38,6 +38,18 @@ export default function Header() {
               Ana Sayfa
             </Link>
             <Link
+              href="/hizmetler"
+              className="text-sm font-medium text-foreground hover:text-orange-primary transition-colors"
+            >
+              Hizmetler
+            </Link>
+            <Link
+              href="/projeler"
+              className="text-sm font-medium text-foreground hover:text-orange-primary transition-colors"
+            >
+              Projeler
+            </Link>
+            <Link
               href="/iletisim"
               className="text-sm font-medium text-foreground hover:text-orange-primary transition-colors"
             >
@@ -47,7 +59,7 @@ export default function Header() {
               asChild
               className="bg-orange-primary text-orange-primary-foreground hover:bg-orange-hover"
             >
-              <Link href="tel:+904526660045">Hemen Ara</Link>
+              <Link href="tel:+905388822812">Hemen Ara</Link>
             </Button>
           </nav>
 
@@ -78,6 +90,20 @@ export default function Header() {
                 Ana Sayfa
               </Link>
               <Link
+                href="/hizmetler"
+                className="block px-3 py-2 text-base font-medium text-foreground hover:text-orange-primary transition-colors"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Hizmetler
+              </Link>
+              <Link
+                href="/projeler"
+                className="block px-3 py-2 text-base font-medium text-foreground hover:text-orange-primary transition-colors"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Projeler
+              </Link>
+              <Link
                 href="/iletisim"
                 className="block px-3 py-2 text-base font-medium text-foreground hover:text-orange-primary transition-colors"
                 onClick={() => setIsMenuOpen(false)}
@@ -89,7 +115,7 @@ export default function Header() {
                   asChild
                   className="w-full bg-orange-primary text-orange-primary-foreground hover:bg-orange-hover"
                 >
-                  <Link href="tel:+904526660045">Hemen Ara</Link>
+                  <Link href="tel:+905388822812">Hemen Ara</Link>
                 </Button>
               </div>
             </div>

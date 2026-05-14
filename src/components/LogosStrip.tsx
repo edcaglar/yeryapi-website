@@ -28,7 +28,7 @@ export default function LogosStrip() {
             <div key={index} className="flex items-center justify-center">
               <div className="relative w-28 h-20 opacity-60 hover:opacity-100 transition-opacity hover:grayscale-0">
                 <Image
-                  src={partner.logo || "/placeholder.svg"}
+                  src={partner.logo}
                   alt={partner.name}
                   sizes="( max-width: 768px ) 50vw, ( max-width: 1200px ) 33vw, 25vw"
                   fill

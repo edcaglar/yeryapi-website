@@ -1,46 +1,35 @@
 import type React from "react";
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { IBM_Plex_Sans } from "next/font/google";
 import "@/app/globals.css";
 
-const inter = Inter({
+const ibmPlexSans = IBM_Plex_Sans({
   subsets: ["latin", "latin-ext"],
   display: "swap",
-  variable: "--font-inter",
+  variable: "--font-ibm-plex-sans",
 });
 
 export const metadata: Metadata = {
-  title: "Yer Yapı Sondaj & Jeofizik - Bilimsel Zemin Çözümleri",
+  title: "Yer Yapı Group | Jeolojik, Jeoteknik Etüt ve Sondaj Hizmetleri",
   description:
-    "Jeoloji, jeofizik ve inşaat mühendisliği alanında uzman ekibimizle zemin etüdü, sondaj, maden araştırma ve yeraltı suyu hizmetleri sunuyoruz.",
-  keywords:
-    "zemin etüdü, sondaj, jeofizik, jeoloji, inşaat mühendisliği, maden araştırma, yeraltı suyu, Ordu",
-  authors: [{ name: "Yer Yapı Sondaj & Jeofizik" }],
-  creator: "Yer Yapı Sondaj & Jeofizik",
-  publisher: "Yer Yapı Sondaj & Jeofizik",
+    "Yer Yapı Group, 2010 yılından bu yana jeolojik-jeoteknik etütler, zemin araştırma sondajları, jeofizik ölçümler ve imar planına esas rapor hizmetleri sunar.",
+  authors: [{ name: "Yer Yapı Group" }],
+  creator: "Yer Yapı Group",
+  publisher: "Yer Yapı Group",
   openGraph: {
-    title: "Yer Yapı Sondaj & Jeofizik - Bilimsel Zemin Çözümleri",
+    title: "Yer Yapı Group | Jeolojik, Jeoteknik Etüt ve Sondaj Hizmetleri",
     description:
-      "Jeoloji, jeofizik ve inşaat mühendisliği alanında uzman ekibimizle zemin etüdü, sondaj, maden araştırma ve yeraltı suyu hizmetleri sunuyoruz.",
-    url: "https://yeryapigroup.com",
-    siteName: "Yer Yapı Sondaj & Jeofizik",
+      "Yer Yapı Group, 2010 yılından bu yana jeolojik-jeoteknik etütler, zemin araştırma sondajları, jeofizik ölçümler ve imar planına esas rapor hizmetleri sunar.",
+    url: "https://www.yeryapigroup.com",
+    siteName: "Yer Yapı Group",
     locale: "tr_TR",
     type: "website",
-    images: [
-      {
-        url: "https://yeryapigroup.com/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Yer Yapı Sondaj & Jeofizik - Bilimsel Zemin Çözümleri",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yer Yapı Sondaj & Jeofizik - Bilimsel Zemin Çözümleri",
+    title: "Yer Yapı Group | Jeolojik, Jeoteknik Etüt ve Sondaj Hizmetleri",
     description:
-      "Jeoloji, jeofizik ve inşaat mühendisliği alanında uzman ekibimizle zemin etüdü, sondaj, maden araştırma ve yeraltı suyu hizmetleri sunuyoruz.",
-    images: ["https://yeryapigroup.com/og-image.png"],
+      "Yer Yapı Group, 2010 yılından bu yana jeolojik-jeoteknik etütler, zemin araştırma sondajları, jeofizik ölçümler ve imar planına esas rapor hizmetleri sunar.",
   },
   robots: {
     index: true,
@@ -53,14 +42,10 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  verification: {
-    google: "your-google-verification-code",
-    yandex: "your-yandex-verification-code",
-  },
   alternates: {
-    canonical: "https://yeryapigroup.com",
+    canonical: "https://www.yeryapigroup.com",
     languages: {
-      "tr-TR": "https://yeryapigroup.com",
+      "tr-TR": "https://www.yeryapigroup.com",
     },
   },
   generator: "v0.app",
@@ -72,7 +57,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="tr" className="dark">
+    <html lang="tr">
       <head>
         <script
           type="application/ld+json"
@@ -81,92 +66,22 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
               "@id": "https://yeryapigroup.com/#organization",
-              name: "Yer Yapı Sondaj & Jeofizik",
+              name: "Yer Yapı Group",
               legalName:
                 "YER YAPI SONDAJ JEOLOJİ JEOFİZİK İNŞAAT MÜHENDİSLİK MADEN ARAŞTIRMA SAN. TİC. LTD. ŞTİ",
               description:
-                "Jeoloji, jeofizik ve inşaat mühendisliği alanında uzman ekibimizle zemin etüdü, sondaj, maden araştırma ve yeraltı suyu hizmetleri sunuyoruz.",
-              url: "https://yeryapigroup.com",
-              telephone: "+90-452-666-00-45",
-              email: "info@yeryapigroup.com",
+                "Yer Yapı Group, 2010 yılından bu yana jeolojik-jeoteknik etütler, zemin araştırma sondajları, jeofizik ölçümler ve imar planına esas rapor hizmetleri sunar.",
+              url: "https://www.yeryapigroup.com",
+              telephone: ["+90-538-882-2812", "+90-533-547-7295", "+90-452-666-00-45"],
+              email: "yer-yapi@outlook.com",
               foundingDate: "2010",
-              slogan: "Bilimsel Zemin Çözümleri, Güvenli Yapılar İçin",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "Atatürk Bulvarı 190/5",
+                streetAddress: "Şarkiye Mah. Atatürk Bulvarı No: 190/5",
                 addressLocality: "Altınordu",
                 addressRegion: "Ordu",
-                postalCode: "52100",
                 addressCountry: "TR",
               },
-              geo: {
-                "@type": "GeoCoordinates",
-                latitude: "40.9839",
-                longitude: "37.8764",
-              },
-              openingHours: ["Mo-Fr 08:00-18:00", "Sa 09:00-16:00"],
-              priceRange: "$$",
-              serviceArea: [
-                {
-                  "@type": "State",
-                  name: "Ordu",
-                },
-                {
-                  "@type": "State",
-                  name: "Samsun",
-                },
-                {
-                  "@type": "State",
-                  name: "Trabzon",
-                },
-              ],
-              hasOfferCatalog: {
-                "@type": "OfferCatalog",
-                name: "Jeoloji ve Jeofizik Hizmetleri",
-                itemListElement: [
-                  {
-                    "@type": "Offer",
-                    itemOffered: {
-                      "@type": "Service",
-                      name: "Zemin Etüdü ve Sondaj",
-                      description:
-                        "Temel sondajları, laboratuvar testleri ve detaylı raporlama hizmetleri",
-                    },
-                  },
-                  {
-                    "@type": "Offer",
-                    itemOffered: {
-                      "@type": "Service",
-                      name: "Maden Sondajı ve Araştırma",
-                      description:
-                        "Rezerv arama, numune alma ve jeolojik rapor hazırlama",
-                    },
-                  },
-                  {
-                    "@type": "Offer",
-                    itemOffered: {
-                      "@type": "Service",
-                      name: "Su Arama ve Sondaj",
-                      description:
-                        "Yeraltı suyu tespiti, içme ve sulama kuyuları açma",
-                    },
-                  },
-                  {
-                    "@type": "Offer",
-                    itemOffered: {
-                      "@type": "Service",
-                      name: "Jeofizik Çalışmalar",
-                      description:
-                        "Sismik, mikrotremör, ERT ve GPR yöntemleri ile yeraltı analizi",
-                    },
-                  },
-                ],
-              },
-              sameAs: [
-                "https://www.linkedin.com/company/yeryapigroup",
-                "https://www.facebook.com/yeryapigroup",
-                "https://www.instagram.com/yeryapigroup",
-              ],
             }),
           }}
         />
@@ -174,10 +89,10 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.png" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
-        <meta name="theme-color" content="#ff8a4c" />
-        <meta name="msapplication-TileColor" content="#ff8a4c" />
+        <meta name="theme-color" content="#1f3b5b" />
+        <meta name="msapplication-TileColor" content="#1f3b5b" />
       </head>
-      <body className={`font-sans ${inter.variable} antialiased`}>
+      <body className={`font-sans ${ibmPlexSans.variable} antialiased`}>
         <div className="">{children}</div>
       </body>
     </html>
